@@ -68,7 +68,7 @@ We further log experiments (hyperparameters and learning curves) to [Weights & B
 
 We provide checkpoints for models trained with PaPE. The checkpoints include the config and the weights of the model.
 
-Download checkpoints [here](https://data.dtu.dk/articles/online_resource/Model_weights_for_Where_to_Attend_A_Principled_Vision-Centric_Position_Encoding_with_Parabolas_/32076279).
+Download checkpoints [here](https://data.dtu.dk/articles/online_resource/Model_weights_for_Where_to_Attend_A_Principled_Vision-Centric_Position_Encoding_with_Parabolas_/32076279) or from [Hugging Face](https://huggingface.co/dtu-pcas/parabolic-positional-encoding).
 
 Here is an example of how to load the ImageNet-1K checkpoint:
 
